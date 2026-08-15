@@ -1,0 +1,212 @@
+# E-Ink Family Messenger - Git Ignore File
+
+# ============================================================
+# Firmware - Arduino
+# ============================================================
+
+# Configuration file with sensitive data
+firmware/config.h
+
+# Arduino build artifacts
+firmware/*.hex
+firmware/*.bin
+firmware/*.elf
+firmware/*.map
+
+# ============================================================
+# Backend - Node.js
+# ============================================================
+
+# Dependencies
+backend/node_modules/
+backend/package-lock.json
+
+# Environment variables
+backend/.env
+
+# Logs
+backend/logs/
+backend/*.log
+backend/npm-debug.log*
+
+# Runtime data
+backend/pids/
+backend/*.pid
+backend/*.seed
+
+# Database files (if using SQLite)
+backend/*.db
+backend/*.sqlite
+backend/*.sqlite3
+
+# ============================================================
+# Operating System
+# ============================================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
+
+# ============================================================
+# IDEs and Editors
+# ============================================================
+
+# VSCode
+.vscode/
+*.code-workspace
+
+# Arduino IDE
+.build/
+.cache/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Eclipse
+.project
+.cproject
+.settings/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+[._]*.s[a-v][a-z]
+[._]*.sw[a-p]
+[._]s[a-v][a-z]
+[._]sw[a-p]
+Session.vim
+.netrwhist
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# ============================================================
+# Documentation
+# ============================================================
+
+# Build artifacts
+docs/_build/
+docs/.doctrees/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+
+# ============================================================
+# Project Specific
+# ============================================================
+
+# User-specific build notes
+BUILD_NOTES_PRIVATE.md
+
+# Test data
+test_data/
+experimental/
+
+# Personal modifications
+custom/
+personal/
+
+# Compiled Python files (if any utility scripts)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ============================================================
+# Hardware Design Files (Optional)
+# ============================================================
+
+# KiCad backup files
+*.bak
+*.bck
+*-cache.lib
+*-rescue.lib
+fp-info-cache
+
+# Eagle backup files
+*.s#?
+*.b#?
+*.l#?
+
+# ============================================================
+# 3D Design Files (Optional)
+# ============================================================
+
+# Temporary CAD files
+*.stl.bak
+*.scad.bak
+
+# ============================================================
+# Secrets and Credentials
+# ============================================================
+
+# Never commit these!
+secrets.json
+credentials.json
+*.key
+*.pem
+*.cert
+
+# WiFi credentials backups
+wifi_backup.txt
+passwords.txt
+
+# ============================================================
+# Generated Files
+# ============================================================
+
+# Screenshots
+screenshots/
+*.png
+*.jpg
+!docs/*.png
+!docs/*.jpg
+
+# Video recordings
+*.mp4
+*.avi
+*.mov
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.rar
+
+# ============================================================
+# Keep These
+# ============================================================
+
+# Force include example configs
+!firmware/config_example.h
+!backend/.env.example
+
+# Keep documentation images
+!docs/images/
+!docs/diagrams/
+
+# Keep README files
+!**/README.md
